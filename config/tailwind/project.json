@@ -1,0 +1,50 @@
+{
+  "darkMode": "class",
+  "theme": {
+    "extend": {
+      "colors": {
+        "brand": {
+          "black": "#060709",
+          "dark": "#0a0c10",
+          "surface": "#101216",
+          "card": "#14171d",
+          "accent": "#6f7f68",
+          "accent-hover": "#879580",
+          "amber": "#F59E0B",
+          "muted": "#8A909E",
+          "subtle": "#545A68",
+          "border": "rgba(255, 255, 255, 0.08)",
+          "border-bright": "rgba(255, 255, 255, 0.16)"
+        }
+      },
+      "fontFamily": {
+        "bodoni": [
+          "\"Bodoni Moda\"",
+          "Georgia",
+          "serif"
+        ],
+        "serif": [
+          "\"Instrument Serif\"",
+          "Georgia",
+          "serif"
+        ],
+        "manrope": [
+          "\"Manrope\"",
+          "sans-serif"
+        ],
+        "mono": [
+          "\"Space Grotesk\"",
+          "monospace"
+        ],
+        "sans": [
+          "\"Inter\"",
+          "sans-serif"
+        ]
+      },
+      "letterSpacing": {
+        "widest": "0.22em",
+        "ultra": "0.28em"
+      }
+    }
+  }
+}

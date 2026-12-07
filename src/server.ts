@@ -13,7 +13,6 @@ const routes: Record<string, string> = {
   '/between-the-frames': 'public/secret.html',
   '/app.js': 'src/app.ts',
   '/styles.css': 'public/styles.css',
-  '/tailwind.js': 'public/tailwind.js',
 };
 const publicRoot = resolve(fileURLToPath(new URL('../public/', import.meta.url)));
 const mimeTypes: Record<string, string> = {

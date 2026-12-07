@@ -1,0 +1,36 @@
+{
+  "theme": {
+    "extend": {
+      "fontFamily": {
+        "serif": [
+          "\"Instrument Serif\"",
+          "Georgia",
+          "serif"
+        ],
+        "sans": [
+          "\"Inter\"",
+          "system-ui",
+          "-apple-system",
+          "sans-serif"
+        ],
+        "bodoni": [
+          "\"Bodoni Moda\"",
+          "Georgia",
+          "serif"
+        ],
+        "manrope": [
+          "\"Manrope\"",
+          "sans-serif"
+        ],
+        "mono": [
+          "\"Space Grotesk\"",
+          "monospace"
+        ]
+      },
+      "letterSpacing": {
+        "widest": "0.22em",
+        "ultra": "0.28em"
+      }
+    }
+  }
+}
