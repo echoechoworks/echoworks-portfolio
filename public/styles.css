@@ -1888,7 +1888,7 @@ main,
 .global-footer-intro p,
 .global-footer a { color: var(--site-sand) !important; }
 .global-footer small,
-.global-footer a:hover { color: var(--site-signal) !important; }
+.global-footer a:hover { color: var(--site-yellow-text) !important; }
 
 /* Landing page: the carousel adopts the same framed project-object treatment. */
 body:has([data-purpose="hero-container"]) [data-purpose="project-carousel-section"] {
@@ -1918,7 +1918,7 @@ body:has([data-purpose="hero-container"]) .carousel-card > div:last-child > span
   background: var(--site-ink) !important;
   border: 1px solid var(--site-umber) !important;
   border-radius: 2px !important;
-  color: var(--site-signal) !important;
+  color: var(--site-yellow-text) !important;
   padding: .4rem .55rem;
 }
 body:has([data-purpose="hero-container"]) .carousel-dot { background: var(--site-sand) !important; }
@@ -1926,7 +1926,7 @@ body:has([data-purpose="hero-container"]) .carousel-dot.scale-125 { background: 
 /* About: editorial text lives directly on the dark umber ground. */
 .about-page .about-kicker,
 .about-page .about-statement-label,
-.about-page .about-contact p { color: var(--site-signal) !important; }
+.about-page .about-contact p { color: var(--site-yellow-text) !important; }
 .about-page .about-intro h1,
 .about-page .about-disciplines span,
 .about-page .about-contact a { color: var(--site-pale-sage) !important; }
@@ -1947,7 +1947,7 @@ body:has([data-purpose="hero-container"]) .carousel-dot.scale-125 { background: 
   padding: .65rem .8rem;
   background: var(--site-ink);
   border: 1px solid var(--site-umber);
-  color: var(--site-signal) !important;
+  color: var(--site-yellow-text) !important;
 }
 
 /* Detail pages: light reading surfaces and physical, dark metadata labels. */
@@ -2001,7 +2001,7 @@ body:has(#project-breadcrumb) #project-commission-section a {
   border: 1px solid var(--site-umber) !important;
   border-radius: 2px !important;
   box-shadow: none !important;
-  color: var(--site-signal) !important;
+  color: var(--site-yellow-text) !important;
 }
 
 /* Landing carousel: all card copy uses the gallery's dark umber ink. */
@@ -2012,7 +2012,7 @@ body:has([data-purpose="hero-container"]) .carousel-card h3 {
 }
 body:has([data-purpose="hero-container"]) .carousel-card > div:last-child > span:last-child,
 body:has([data-purpose="hero-container"]) .carousel-card > div:last-child > span:last-child * {
-  color: var(--site-signal) !important;
+  color: var(--site-yellow-text) !important;
 }
 
 /* Landing wheel image labels echo the tape-machine's warm sand markings. */
@@ -2058,7 +2058,7 @@ body:has(#project-breadcrumb) #detail-spec-value-1,
 body:has(#project-breadcrumb) #detail-spec-value-2,
 body:has(#project-breadcrumb) #detail-spec-value-3,
 body:has(#project-breadcrumb) #detail-spec-value-4 {
-  color: var(--site-signal) !important;
+  color: var(--site-yellow-text) !important;
 }
 
 body:has(#project-breadcrumb) [id^="detail-spec-label"] {
@@ -2101,7 +2101,7 @@ body:has(#project-breadcrumb) [id^="detail-spec-value"] a:hover {
 }
 
 .line21-link:hover {
-  color: var(--site-signal) !important;
+  color: var(--site-yellow-text) !important;
 }
 
 body:has(#project-breadcrumb) h1,
@@ -2406,7 +2406,7 @@ body:has(#project-breadcrumb) section.quiet-sonia-media-layout .quiet-sonia-main
 body:has(#project-breadcrumb) section.quiet-sonia-media-layout .quiet-sonia-main-media > div { height: 100%; min-height: 500px; aspect-ratio: auto; }
 .quiet-sonia-tracklist { min-height: 500px; padding: 1rem; border: 4px solid var(--site-umber); background: #0b0b0b; }
 .quiet-sonia-tracklist-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0 0 .75rem; color: var(--site-sand); }
-.quiet-sonia-tracklist-heading a { color: var(--site-signal); font-family: var(--type-meta); font-size: .69rem; letter-spacing: .08em; text-transform: uppercase; }
+.quiet-sonia-tracklist-heading a { color: var(--site-yellow-text); font-family: var(--type-meta); font-size: .69rem; letter-spacing: .08em; text-transform: uppercase; }
 .quiet-sonia-tracklist iframe { display: block; width: 100%; height: 448px; border: 0; }
 @media (max-width: 900px) {
   body:has(#project-breadcrumb) section.quiet-sonia-media-layout { display: block; }
@@ -2419,7 +2419,7 @@ body:has(#project-breadcrumb) section.mothland-media-layout .mothland-main-media
 body:has(#project-breadcrumb) section.mothland-media-layout .mothland-main-media > div { height: 100%; min-height: 500px; aspect-ratio: auto; }
 .mothland-tracklist { min-height: 500px; padding: 1rem; border: 4px solid var(--site-umber); background: #0b0b0b; }
 .mothland-tracklist-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0 0 .75rem; color: var(--site-sand); }
-.mothland-tracklist-heading a { color: var(--site-signal); font-family: var(--type-meta); font-size: .69rem; letter-spacing: .08em; text-transform: uppercase; }
+.mothland-tracklist-heading a { color: var(--site-yellow-text); font-family: var(--type-meta); font-size: .69rem; letter-spacing: .08em; text-transform: uppercase; }
 .mothland-tracklist iframe { display: block; width: 100%; height: 448px; border: 0; }
 @media (max-width: 900px) {
   body:has(#project-breadcrumb) section.mothland-media-layout { display: block; }
@@ -4398,12 +4398,12 @@ body.about-page .about-intro .about-hero-portrait { position: relative; inset: a
 .contact-scroll-anchor { position: absolute; top: 2cm; left: 0; width: 1px; height: 1px; scroll-margin-top: 4.5rem; pointer-events: none; }
 
 .carousel-explore-link { position: relative; z-index: 45; display: inline-flex; align-items: center; gap: .85rem; padding: .8rem 1.3rem; margin: 0 auto 2rem; border: 1px solid rgba(184,186,170,.38); border-radius: 999px; color: var(--site-pale-sage); background: rgba(23,25,23,.25); font: 400 .7rem/1.4 var(--type-meta), monospace; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .55s ease, transform .55s ease, visibility .55s, border-color .2s, background .2s; }
-.carousel-explore-link { margin: 2rem auto 0; color: var(--site-signal) !important; }
+.carousel-explore-link { margin: 2rem auto 0; color: var(--site-yellow-text) !important; }
 .carousel-explore-link.is-visible, .carousel-explore-link:focus-visible { opacity: 1; visibility: visible; transform: translateY(0); }
 .carousel-explore-link:hover { border-color: var(--site-pale-sage); background: rgba(184,186,170,.09); }
 @media (prefers-reduced-motion: reduce) { .carousel-explore-link { transition: none; transform: none; } }
 
-.project-back-overlay { position: fixed; top: calc(4.5rem + 1.25rem); left: clamp(1rem, 2.5vw, 3rem); z-index: 45; display: inline-flex; align-items: center; gap: .7rem; padding: .85rem 1.15rem; border: 1px solid rgba(184,186,170,.3); border-radius: 999px; background: rgba(23,25,23,.88); backdrop-filter: blur(12px); color: var(--site-signal); font: 400 .7rem/1.4 var(--type-meta), monospace; text-transform: uppercase; letter-spacing: .08em; text-decoration: none; box-shadow: 0 4px 20px rgba(0,0,0,.14); opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(-6px); transition: opacity .35s ease, transform .35s ease, visibility .35s, border-color .2s; }
+.project-back-overlay { position: fixed; top: calc(4.5rem + 1.25rem); left: clamp(1rem, 2.5vw, 3rem); z-index: 45; display: inline-flex; align-items: center; gap: .7rem; padding: .85rem 1.15rem; border: 1px solid rgba(184,186,170,.3); border-radius: 999px; background: rgba(23,25,23,.88); backdrop-filter: blur(12px); color: var(--site-yellow-text); font: 400 .7rem/1.4 var(--type-meta), monospace; text-transform: uppercase; letter-spacing: .08em; text-decoration: none; box-shadow: 0 4px 20px rgba(0,0,0,.14); opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(-6px); transition: opacity .35s ease, transform .35s ease, visibility .35s, border-color .2s; }
 .project-back-overlay.is-visible { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); }
 .project-back-overlay:hover { border-color: var(--site-signal); }
 @media (max-width: 700px) { .project-back-overlay { top: calc(4.5rem + .75rem); padding: .7rem .95rem; font-size: .62rem; } }
@@ -4882,7 +4882,7 @@ body.about-page .about-main .about-statement-label {
 }
 body.about-page .about-main .about-contact a,
 body.about-page .about-main .about-contact a:hover {
-  color: var(--site-signal) !important;
+  color: var(--site-yellow-text) !important;
 }
 
 body.about-page .about-main .about-statement .about-statement-label {
@@ -5001,3 +5001,143 @@ body.about-page .about-flow-continuation p { font-size: clamp(1rem, 1.2vw, 1.125
 @media (max-width: 700px) {
   body.about-page .about-flow-continuation { grid-row: 3; }
 }
+
+/* Keep the landing statement on two deliberate lines. */
+[data-purpose='statement-display'] h1 {
+  flex-direction: column;
+  align-items: center;
+}
+[data-purpose='statement-display'] h1 .font-hero-serif {
+  padding-right: 0 !important;
+}
+
+/* View icons render immediately without waiting for the external icon font. */
+.project-view-toggle .project-view-icon { display: block; flex-shrink: 0; width: 16px; height: 16px; }
+
+/* Flow continuation follows the same body scale as later chapter paragraphs. */
+body.about-page .about-flow-continuation p { font-size: clamp(1rem, 1.2vw, 1.125rem); line-height: 1.85; }
+@media (min-width: 701px) and (max-width: 1599px) {
+  body.about-page .about-flow-continuation p { font-size: 1rem; line-height: 1.75; }
+}
+
+/* Emergence completes the alternating rehearsal and performance spreads. */
+body.about-page .about-main .about-emergence-spread {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 4rem); align-items: center;
+}
+.about-emergence-text { min-width: 0; }
+.about-emergence-text .about-statement-label { margin-bottom: 1.25rem; }
+.about-emergence-image { min-width: 0; margin: 0; }
+.about-emergence-image img { display: block; width: 100%; height: auto; border-radius: 3px; }
+@media (max-width: 700px) {
+  body.about-page .about-main .about-emergence-spread { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+}
+
+/* Align the performance image with the opening text below the chapter title. */
+@media (min-width: 701px) {
+  body.about-page .about-main .about-emergence-spread { align-items: start; }
+  body.about-page .about-emergence-image { margin-top: calc(3.75rem * 1.08 + 4.3rem); }
+}
+@media (min-width: 701px) and (max-width: 1599px) {
+  body.about-page .about-emergence-image { margin-top: calc(2.65rem * 1.08 + 3.7rem); }
+}
+
+/* Match Flow's image alignment to the opening body text, as in Emergence. */
+@media (min-width: 701px) {
+  body.about-page .about-flow-image {
+    align-self: start;
+    margin-top: calc(3.75rem * 1.08 + 4.3rem);
+  }
+}
+@media (min-width: 701px) and (max-width: 1599px) {
+  body.about-page .about-flow-image { margin-top: calc(2.65rem * 1.08 + 3.7rem); }
+}
+
+/* Philosophy artwork starts level with the opening body text on desktop. */
+@media (min-width: 701px) {
+  body.about-page .about-philosophy-aside .about-moth-feature {
+    margin-top: calc(3.75rem * 1.08 + 4.3rem - 1.54rem);
+  }
+}
+@media (min-width: 701px) and (max-width: 1599px) {
+  body.about-page .about-philosophy-aside .about-moth-feature {
+    margin-top: calc(2.65rem * 1.08 + 3.7rem - 1.54rem);
+  }
+}
+
+/* Chapter indices sit opposite their headings, matching Philosophy's layout. */
+@media (min-width: 701px) {
+  body.about-page .about-main :is(.about-structure-spread, .about-flow-spread, .about-emergence-spread) { position: relative; }
+  body.about-page :is(.about-structure-text, .about-flow-text, .about-emergence-text) > .about-statement-label {
+    position: absolute;
+    top: 2.5rem;
+    width: calc((100% - clamp(2rem, 4vw, 4rem)) / 2);
+    margin: 0;
+  }
+  body.about-page :is(.about-structure-text, .about-emergence-text) > .about-statement-label {
+    left: calc((100% + clamp(2rem, 4vw, 4rem)) / 2);
+  }
+  body.about-page .about-flow-text > .about-statement-label { left: 0; }
+}
+@media (min-width: 701px) and (max-width: 1599px) {
+  body.about-page :is(.about-structure-text, .about-flow-text, .about-emergence-text) > .about-statement-label { top: 1.75rem; }
+}
+
+/* Use measured paragraph alignment instead of fixed heading-height estimates. */
+@media (min-width: 701px) {
+  body.about-page .about-main .about-statement figure:is(.about-moth-feature, .about-structure-image, .about-flow-image, .about-emergence-image) {
+    align-self: start;
+    margin-top: var(--about-art-offset, 0px) !important;
+  }
+}
+@media (min-width: 701px) {
+  body.about-page .about-philosophy-aside { display: flow-root; }
+}
+
+/* Return the chapter indices to the reading column above their titles. */
+body.about-page :is(.about-structure-text, .about-flow-text, .about-emergence-text) > .about-statement-label {
+  position: static;
+  inset: auto;
+  width: auto;
+  margin: 0 0 1.25rem;
+}
+
+/* A centred closing statement with a comfortable reading measure. */
+body.about-page .about-main .about-closing-thoughts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+body.about-page .about-closing-thoughts .about-statement-copy {
+  width: 100%;
+  max-width: 46rem;
+  margin-inline: auto;
+}
+body.about-page .about-closing-thoughts .about-statement-label { padding-top: 0; }
+
+/* Place chapter indices opposite the headings on desktop. */
+@media (min-width: 701px) {
+  body.about-page :is(.about-structure-text, .about-flow-text, .about-emergence-text) > .about-statement-label {
+    position: absolute;
+    top: 2.5rem;
+    width: calc((100% - clamp(2rem, 4vw, 4rem)) / 2);
+    margin: 0;
+  }
+  body.about-page :is(.about-structure-text, .about-emergence-text) > .about-statement-label {
+    left: calc((100% + clamp(2rem, 4vw, 4rem)) / 2);
+  }
+  body.about-page .about-flow-text > .about-statement-label { left: 0; }
+}
+@media (min-width: 701px) and (max-width: 1599px) {
+  body.about-page :is(.about-structure-text, .about-flow-text, .about-emergence-text) > .about-statement-label { top: 1.75rem; }
+}
+
+/* Yellow accent for the About hero's collaborative statement. */
+body.about-page .about-main .about-intro h1 em {
+  color: #F6CE37 !important;
+}
+
+/* Shared yellow lettering, sampled from the Natsværmer artwork. */
+:root { --site-yellow-text: #f6ce37; }
